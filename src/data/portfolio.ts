@@ -179,7 +179,7 @@ export const portfolio: PortfolioItem[] = [
   {
     type: 'Saba Documentation',
     description:
-      'Cornerstone Saba’s customizable suite helps companies thrive in an ever-changing world. This platform helps employees, customers, and partners complete important training, build skills, stay agile, and work smarter..',
+      'Cornerstone Saba’s customizable suite helps companies thrive in an ever-changing world. This platform helps employees, customers, and partners complete important training, build skills, stay agile, and work smarter.',
     tags: ['Release Notes', 'Change Logs', 'Whats New'],
     icon: Code2,
     sampleUrl: 'https://help.sabacloud.com/sabacloud/index.html',
@@ -215,7 +215,7 @@ export const portfolio: PortfolioItem[] = [
   {
     type: 'Avaya Workplace Client Notes',
     description:
-      'Avaya Workplace Client is a soft phone application that provides access to Unified Communications (UC) and Over the Top (OTT) services. You can access Avaya Workplace Client on varios platforms.',
+      'Avaya Workplace Client is a soft phone application that provides access to Unified Communications (UC) and Over the Top (OTT) services. You can access Avaya Workplace Client on various platforms.',
     tags: ['User and Admin guide', 'Contact Center', 'Communication'],
     icon: BookOpen,
     sampleUrl: 'https://documentation.avaya.com/en-us/home/bundle/avaya-communicator/avaya_ix_workplace_client_overview_specification_a/avaya-workplace-client-overview.html',
@@ -249,7 +249,7 @@ export const portfolio: PortfolioItem[] = [
   {
     type: 'Avaya Device Enrollment Services to Manage Endpoints',
     description:
-      'Device Enrollment Services provides a mechanism for Avaya endpoints to be securely authenticated and redirected to the file server. By simplifying and automating the discovery of the provisioning server, Device Enrollment Services reduces the costs involved in deploying an out-of-the-box device..',
+      'Device Enrollment Services provides a mechanism for Avaya endpoints to be securely authenticated and redirected to the file server. By simplifying and automating the discovery of the provisioning server, Device Enrollment Services reduces the costs involved in deploying an out-of-the-box device.',
     tags: ['Endpoints', 'Provisioning', 'DES'],
     icon: PlayCircle,
     sampleUrl: 'https://documentation.avaya.com/en-us/home/bundle/device-enrollment-service/usingavayadeviceenrollmentservicestomanageendpoint/device-enrollment-services-overview.html',
@@ -312,7 +312,7 @@ responsibilities: [
     title: 'Senior Technical Writer',
     period: 'January 2018 – February 2021',
     responsibilities: [
-      'Developed and maintained technical a comprehensive Book feature matric to track feature coverage.',
+      'Developed and maintained a comprehensive documentation feature matrix to track product feature coverage and ensure documentation completeness across releases.',
       'Collaborated with engineering, testing, product, and support teams.',
       'Facilitated Agile ceremonies, including daily stand-ups, sprint planning, retrospectives, demonstrations, and reviews.',
       'Supported backlog management, stakeholder communication, and resolution of delivery dependencies.',
