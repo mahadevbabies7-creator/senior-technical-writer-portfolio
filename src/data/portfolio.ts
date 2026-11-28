@@ -350,7 +350,19 @@ export const certifications: Credential[] = [
   },
   {
     title: 'Advanced Technical Writing',
-    issuer: 'Professional Course',
+    issuer: 'TechTotal Soft Systems Private Limited, Hyderabad',
+    type: 'course',
+    icon: BadgeCheck,
+  },
+    {
+    title: 'Introduction to Git and GitHub',
+    issuer: 'Google',
+    type: 'course',
+    icon: BookOpen,
+  },
+    {
+    title: 'Python for Absolute Beginners',
+    issuer: 'Udemy',
     type: 'course',
     icon: BookOpen,
   },
