@@ -351,7 +351,7 @@ export const certifications: Credential[] = [
   {
     title: 'Advanced Technical Writing',
     issuer: 'TechTotal Soft Systems Private Limited, Hyderabad',
-    type: 'course',
+    type: 'certification',
     icon: BadgeCheck,
   },
     {
@@ -373,14 +373,14 @@ export const certifications: Credential[] = [
     icon: Lightbulb,
   },
   {
-    title: "A Beginner's Guide to Writing User Stories",
-    issuer: 'LinkedIn',
+    title: "Introduction To UX Writing",
+    issuer: 'Udemy',
     type: 'course',
     icon: Lightbulb,
   },
   {
-    title: 'Scrum Advanced',
-    issuer: 'LinkedIn',
+    title: 'Introduction to AI',
+    issuer: 'Google',
     type: 'course',
     icon: Lightbulb,
   },
